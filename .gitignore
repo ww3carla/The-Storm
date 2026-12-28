@@ -1,0 +1,41 @@
+# Generate de Unity
+/Library/
+/Temp/
+/obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Builds/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+UpgradeLog*.htm
+
+# Sistem de operare
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Note si capturi de lucru
+/PROMPT_CONTINUARE.md
+/.claude/
+/Captures/
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+
+# Resurse Unity Asset Store: licenta nu permite redistribuirea fisierelor
+/Assets/Forst/
+/Assets/Forst.meta
+/Assets/Wolf/
+/Assets/Wolf.meta
+/Assets/living birds/
+/Assets/living birds.meta
+
+# Personaje si animatii Mixamo: nu se redistribuie ca fisiere
+/Assets/Furtuna/Models/Personaje/
+/Assets/Furtuna/Models/Personaje.meta

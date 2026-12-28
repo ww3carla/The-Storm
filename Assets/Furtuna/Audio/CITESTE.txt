@@ -1,0 +1,17 @@
+Sunetele din acest folder sunt CC0 (domeniu public), descarcate de pe OpenGameArt.org pe 6.12.2026.
+Nu e obligatorie atribuirea, dar ii mentionam pe autori:
+
+Ambient/Ploaie.ogg        - "Rain (loopable)" de Ylmir
+Ambient/Tunet_*.wav       - "Rain + Long Thunder" (rain-long-thunder), taiat doar tunetul
+Ambient/Vant.ogg          - "Wind" de IgnasD
+Ambient/Greieri.mp3       - "Crickets Ambient Noise - loopable" de Wolfgang_
+Ambient/Foc.wav           - "Fireplace Sound loop" de PagDev
+Ambient/Inima.wav         - "Heartbeat sounds" de bart
+Pasi/*                    - "Different steps on wood, stone, leaves, gravel and mud" de TinyWorlds
+Obiecte/Usa_*             - "Door Open, Door Close Set" de qubodup
+Obiecte/Clic, Lanterna    - "51 UI sound effects" de Kenney
+Obiecte/Ridica_*, Cheie, Aprinde_foc, Ritual_vraja, Pagina - "80 CC0 RPG SFX" de rubberduck
+Creaturi/Urlet, Raget, Mormait*, Monstru - "80 CC0 creature SFX" de rubberduck
+Creaturi/Lup.mp3          - "Wolf Monster Sound" de CaveboyTup
+Creaturi/Corb.wav         - "Crow caw" de zeroisnotnull
+Iele/Iele_vaiet*          - "Ghost Monster Voice Moaning & Growling" de qubodup
